@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quem É Jesus de Nazaré? — Investigação Bíblica e Histórica | CCIα</title>
+  
+  <!-- Tipografia institucional e editorial limpa (Estilo JW.ORG) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM ORGANIZACIONAL (ESTILO JW.ORG BÍBLIA DE ESTUDO)
+       ========================================================================== */
+    :root {
+      --jw-navy: #193c66;           /* Azul institucional corporativo */
+      --jw-navy-dark: #122c4d;      /* Azul escuro rodapé */
+      --jw-blue-bar: #234c7a;       /* Barra de navegação */
+      --jw-blue-hover: #16365c;
+      --jw-link: #0056b3;
+      --jw-link-hover: #003875;
+      
+      --bg-page: #f5f5f5;           /* Fundo neutro clássico */
+      --bg-surface: #ffffff;        /* Branco puro */
+      --bg-box: #f0f2f5;           /* Cinza suave para caixas */
+      --bg-sidebar: #f7f9fa;
+      --border-gray: #dcdcdc;       /* Bordas finas e sóbrias */
+      --border-subtle: #e8e8e8;
+      
+      --text-main: #222222;         /* Texto principal de alto contraste */
+      --text-secondary: #444444;    /* Texto secundário */
+      --text-muted: #666666;
+      
+      --accent-gold: #b38019;       /* Dourado sóbrio institucional */
+      --accent-blue-light: #e6f0fa;
+      
+      --font-body: 'Noto Serif', Georgia, 'Times New Roman', serif;
+      --font-ui: 'Noto Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      --font-mono: 'Roboto Mono', monospace;
+      
+      --reading-width: 860px;
+      --sidebar-width: 310px;
+      --study-panel-width: 450px;
+      --radius: 2px;
+    }
+
+    [data-theme="sepia"] {
+      --bg-page: #f2e7d0;
+      --bg-surface: #f9f1e1;
+      --bg-box: #eae0c8;
+      --bg-sidebar: #f5edd9;
+      --border-gray: #d4c7ac;
+      --text-main: #2b2316;
+      --text-secondary: #524430;
+      --jw-navy: #3a2e1e;
+      --jw-navy-dark: #292014;
+      --jw-blue-bar: #4c3c28;
+      --jw-link: #7a4600;
+      --accent-blue-light: #e6dac0;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #13171f;
+      --bg-surface: #1a202c;
+      --bg-box: #242c3d;
+      --bg-sidebar: #161c27;
+      --border-gray: #343e52;
+      --border-subtle: #2d3748;
+      --text-main: #ededed;
+      --text-secondary: #cccccc;
+      --text-muted: #999999;
+      --jw-navy: #161e2b;
+      --jw-navy-dark: #0f141d;
+      --jw-blue-bar: #1f2a3c;
+      --jw-link: #62a8ea;
+      --accent-blue-light: #23334d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-ui);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Cabeçalho */
+    header.site-header {
+      background-color: var(--jw-navy);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    }
+
+    .header-top {
+      max-width: 1560px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-logo-img {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 2px;
+      border-radius: var(--radius);
+    }
+
+    .brand-titles h1 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .brand-titles p {
+      font-size: 0.75rem;
+      opacity: 0.85;
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-tool {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #ffffff;
+      padding: 5px 10px;
+      border-radius: var(--radius);
+      font-size: 0.8rem;
+      cursor: pointer;
+      font-family: var(--font-ui);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+    .btn-tool:hover {
+      background: rgba(255,255,255,0.24);
+    }
+
+    /* Barra de Navegação Breadcrumb */
+    .nav-bar {
+      background-color: var(--jw-blue-bar);
+      color: #ffffff;
+      font-size: 0.85rem;
+      padding: 6px 20px;
+    }
+    .nav-bar-inner {
+      max-width: 1560px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .breadcrumbs {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      color: rgba(255,255,255,0.8);
+    }
+    .breadcrumbs a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .breadcrumbs a:hover {
+      text-decoration: underline;
+    }
+
+    /* Layout Principal em 3 Colunas */
+    .main-wrapper {
+      max-width: 1560px;
+      margin: 0 auto;
+      display: flex;
+      min-height: calc(100vh - 90px);
+    }
+
+    /* Coluna 1: Sumário Lateral */
+    aside.sidebar-nav {
+      width: var(--sidebar-width);
+      background-color: var(--bg-sidebar);
+      border-right: 1px solid var(--border-gray);
+      flex-shrink: 0;
+      position: sticky;
+      top: 86px;
+      height: calc(100vh - 86px);
+      overflow-y: auto;
+      padding: 18px 12px;
+    }
+
+    .sidebar-heading {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      padding-left: 6px;
+    }
+
+    .chapter-nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .chapter-nav-btn {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 8px 10px;
+      border-radius: var(--radius);
+      color: var(--text-secondary);
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      cursor: pointer;
+      line-height: 1.35;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      transition: background 0.15s;
+    }
+
+    .chapter-nav-btn:hover {
+      background-color: var(--bg-box);
+      color: var(--text-main);
+    }
+
+    .chapter-nav-btn.active {
+      background-color: var(--accent-blue-light);
+      color: var(--jw-link);
+      font-weight: 700;
+      border-left: 3px solid var(--jw-link);
+    }
+
+    .chapter-badge {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      min-width: 20px;
+    }
+
+    /* Coluna 2: Conteúdo Central de Leitura */
+    main.content-area {
+      flex: 1;
+      background-color: var(--bg-surface);
+      padding: 36px 44px 70px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .article-container {
+      max-width: var(--reading-width);
+      width: 100%;
+    }
+
+    .article-header {
+      border-bottom: 1px solid var(--border-gray);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    .article-category {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--jw-link);
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    h1.article-title {
+      font-family: var(--font-ui);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .article-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .chapter-view {
+      display: none;
+    }
+    .chapter-view.active {
+      display: block;
+    }
+
+    h2.section-h2 {
+      font-family: var(--font-ui);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 32px 0 16px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    h3.section-h3 {
+      font-family: var(--font-ui);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--jw-navy);
+      margin: 24px 0 12px;
+    }
+
+    p.text-p {
+      font-family: var(--font-body);
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-main);
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+
+    .bible-ref {
+      color: var(--jw-link);
+      text-decoration: underline;
+      text-decoration-color: rgba(0, 86, 179, 0.4);
+      cursor: pointer;
+      font-weight: 600;
+      padding: 0 2px;
+    }
+    .bible-ref:hover {
+      background-color: var(--accent-blue-light);
+      color: var(--jw-link-hover);
+    }
+
+    .callout-box {
+      background-color: var(--bg-box);
+      border-left: 4px solid var(--jw-navy);
+      padding: 16px 20px;
+      margin: 22px 0;
+    }
+
+    .callout-box p {
+      font-family: var(--font-body);
+      font-size: 1.02rem;
+      margin-bottom: 0;
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+
+    .callout-title {
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--jw-navy);
+      margin-bottom: 6px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid var(--border-gray);
+    }
+
+    table.jw-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      font-family: var(--font-ui);
+    }
+
+    table.jw-table th {
+      background-color: var(--bg-box);
+      border-bottom: 2px solid var(--border-gray);
+      padding: 10px 12px;
+      text-align: left;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    table.jw-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+      line-height: 1.5;
+    }
+
+    table.jw-table tr:nth-child(even) {
+      background-color: var(--bg-sidebar);
+    }
+
+    .pagination-bar {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-gray);
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .btn-nav-page {
+      background-color: var(--bg-box);
+      border: 1px solid var(--border-gray);
+      color: var(--jw-link);
+      padding: 8px 16px;
+      border-radius: var(--radius);
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-nav-page:hover {
+      background-color: var(--accent-blue-light);
+    }
+
+    /* Coluna 3: Painel de Estudo Lateral (Bíblia de Estudo) */
+    aside.study-panel {
+      width: var(--study-panel-width);
+      background-color: var(--bg-sidebar);
+      border-left: 1px solid var(--border-gray);
+      flex-shrink: 0;
+      position: sticky;
+      top: 86px;
+      height: calc(100vh - 86px);
+      overflow-y: auto;
+      padding: 18px;
+      display: none;
+    }
+
+    aside.study-panel.open {
+      display: block;
+    }
+
+    .study-panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-gray);
+      margin-bottom: 14px;
+    }
+
+    .study-panel-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .btn-close-study {
+      background: none;
+      border: none;
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 2px 6px;
+    }
+
+    .study-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .study-box-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--jw-link);
+      margin-bottom: 4px;
+    }
+
+    .original-lang-text {
+      font-family: 'Times New Roman', var(--font-body);
+      font-size: 1.15rem;
+      color: var(--text-main);
+      line-height: 1.5;
+      margin-bottom: 4px;
+    }
+
+    .hebrew-text {
+      direction: rtl;
+      text-align: right;
+      font-size: 1.3rem;
+    }
+
+    .translit-text {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .literal-trans {
+      font-size: 0.92rem;
+      color: var(--text-main);
+      padding-top: 6px;
+      border-top: 1px dashed var(--border-gray);
+    }
+
+    .viewpoint-card {
+      padding: 10px 12px;
+      border-radius: var(--radius);
+      font-size: 0.85rem;
+      margin-top: 6px;
+    }
+    .viewpoint-card.trin {
+      background-color: var(--accent-blue-light);
+      border-left: 3px solid var(--jw-link);
+    }
+    .viewpoint-card.non-trin {
+      background-color: var(--bg-box);
+      border-left: 3px solid var(--accent-gold);
+    }
+    .viewpoint-card h4 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+      color: var(--text-main);
+    }
+
+    .search-bar-wrap {
+      margin-bottom: 14px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 7px 10px;
+      font-size: 0.85rem;
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius);
+      background: var(--bg-surface);
+      color: var(--text-main);
+    }
+
+    /* Rodapé Institucional */
+    footer.site-footer {
+      background-color: var(--jw-navy-dark);
+      color: #ffffff;
+      padding: 24px 20px;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 1024px) {
+      aside.sidebar-nav {
+        display: none;
+      }
+      aside.study-panel {
+        position: fixed;
+        right: 0;
+        top: 86px;
+        z-index: 1600;
+        width: 100%;
+        max-width: 430px;
+        box-shadow: -3px 0 10px rgba(0,0,0,0.15);
+      }
+      main.content-area {
+        padding: 24px 18px 50px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand-wrap">
+        <img src="./CCIα (1).png" alt="Logo CCIα" class="brand-logo-img" onerror="this.style.display='none'">
+        <div class="brand-titles">
+          <h1>Comunidade Cristã Irmãos Alétheia</h1>
+          <p>CCIα • Pesquisa Bíblica e Investigação</p>
+        </div>
+      </a>
+
+      <div class="header-tools">
+        <a href="index.html" class="btn-tool">🏠 Início</a>
+        <button class="btn-tool" onclick="toggleTheme('light')">☀️ Claro</button>
+        <button class="btn-tool" onclick="toggleTheme('sepia')">📖 Sépia</button>
+        <button class="btn-tool" onclick="toggleTheme('dark')">🌙 Escuro</button>
+        <button class="btn-tool" onclick="adjustFont(-1)">A-</button>
+        <button class="btn-tool" onclick="adjustFont(1)">A+</button>
+      </div>
+    </div>
+
+    <!-- Navegação Breadcrumb -->
+    <div class="nav-bar">
+      <div class="nav-bar-inner">
+        <div class="breadcrumbs">
+          <a href="index.html">Início</a> &gt;
+          <a href="index.html#estudos">Estudos</a> &gt;
+          <span>Quem É Jesus de Nazaré? (Investigação Bíblica Completa)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Layout Principal -->
+  <div class="main-wrapper">
+
+    <!-- Coluna 1: Sumário Lateral -->
+    <aside class="sidebar-nav" id="sidebarNav">
+      <div class="search-bar-wrap">
+        <input type="text" class="search-input" id="sidebarSearch" placeholder="🔍 Pesquisar no estudo..." oninput="searchInArticle()">
+      </div>
+
+      <div class="sidebar-heading">Capítulos do Estudo</div>
+      <ul class="chapter-nav-list">
+        <li><button class="chapter-nav-btn active" onclick="showChapter('cap1')"><span class="chapter-badge">1</span> Introdução Metodológica</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap2')"><span class="chapter-badge">2</span> Monoteísmo & 2º Templo</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap3')"><span class="chapter-badge">3</span> Preexistência & Criação</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap4')"><span class="chapter-badge">4</span> Jesus é Chamado de Deus?</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap5')"><span class="chapter-badge">5</span> Jesus & Identidade de YHWH</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap6')"><span class="chapter-badge">6</span> Distinção & Subordinação</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap7')"><span class="chapter-badge">7</span> História da Trindade & Concílios</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap8')"><span class="chapter-badge">8</span> Quadro Comparativo Sistemático</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap9')"><span class="chapter-badge">9</span> Avaliação Crítica dos Modelos</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('cap10')"><span class="chapter-badge">10</span> Conclusão da Investigação</button></li>
+        <li><button class="chapter-nav-btn" onclick="showChapter('capRef')"><span class="chapter-badge">📚</span> Bibliografia Acadêmica</button></li>
+      </ul>
+    </aside>
+
+    <!-- Coluna 2: Conteúdo Central -->
+    <main class="content-area">
+      <div class="article-container">
+
+        <div class="article-header">
+          <div class="article-category">Estudo Bíblico • Investigação Crítica</div>
+          <h1 class="article-title" id="pageTitle">Quem É Jesus de Nazaré?</h1>
+          <div class="article-meta">
+            Comunidade Cristã Irmãos Alétheia (CCIα) • <em>Dica: toque nos versículos sublinhados para abrir as notas de estudo interlineares em grego e hebraico.</em>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 1
+             ========================================================================== -->
+        <div id="view-cap1" class="chapter-view active">
+          <h2 class="section-h2">1. Introdução Metodológica e Hermenêutica</h2>
+          
+          <h3 class="section-h3">1.1 A Pergunta Central e a Relevância Histórico-Teológica</h3>
+          <p class="text-p">
+            Poucas perguntas tiveram tanto impacto sobre a história da civilização ocidental, o pensamento religioso e a reflexão teológica quanto a indagação dirigida por Jesus de Nazaré aos seus discípulos na região de Cesareia de Filipe: <em>“Mas vós, quem dizeis que eu sou?”</em> (Marcos 8:29).
+          </p>
+          <p class="text-p">
+            Nos escritos do Novo Testamento, Jesus é retratado através de uma rica e complexa rede de títulos, funções e prerrogativas. Ele é confessado como o Messias prometido à casa de Davi, o Filho de Deus, o Senhor ressuscitado, o Logos preexistente por meio de quem o universo veio à existência e o Redentor que ofereceu sua vida em resgate por muitos. Simultaneamente, esses mesmos escritos preservam de forma contínua, explícita e consistente uma distinção relacional entre Jesus e Aquele a quem ele invoca em oração como seu Pai e seu Deus.
+          </p>
+          <p class="text-p">
+            Essa convergência de dados textuais deu origem a uma das mais fundamentais controvérsias da teologia histórica: <strong>Jesus de Nazaré é o próprio Deus Todo-Poderoso subsistindo eternamente como uma das pessoas da Divindade trina, ou é uma pessoa ontologicamente distinta do Deus Todo-Poderoso, sendo seu Filho primogênito, Messias ungido, Senhor soberanamente exaltado e Supremo Agente de sua obra criadora e redentora?</strong>
+          </p>
+          <p class="text-p">
+            A investigação torna-se ainda mais exigente quando os textos são examinados em seus idiomas originais — o hebraico e aramaico das Escrituras de Israel e o grego helenístico (koiné) do Novo Testamento. Termos de suma importância como <em>theos</em> (θεός), <em>kyrios</em> (κύριος), <em>logos</em> (λόγος), <em>prōtotokos</em> (πρωτότοκος) e <em>monogenēs</em> (μονογενής) possuem nuances sintáticas e históricas que não podem ser reduzidas a fórmulas simplistas de tradução. Da mesma forma, as citações das Escrituras Hebraicas realizadas pelos apóstolos exigem uma compreensão detalhada do monoteísmo do período do Segundo Templo.
+          </p>
+
+          <h3 class="section-h3">1.2 A Abordagem Metodológica em Cinco Níveis Epistemológicos</h3>
+          <div class="callout-box">
+            <div class="callout-title">Níveis de Rigor Analítico da CCIα</div>
+            <p>
+              1. <strong>Nível da Crítica Textual:</strong> Estabelecer a forma mais antiga e confiável do texto grego e hebraico a partir dos papiros mais primitivos (P66, P75) e grandes unciais (Sinaítico, Vaticano, Alexandrino; NA28/UBS5).<br>
+              2. <strong>Nível da Análise Filológica e Gramatical:</strong> Exegese rigorosa em grego e hebraico, sintaxe, predicados anartros e construções genitivas com léxicos acadêmicos padrão (BDAG, HALOT, Trench, Wallace).<br>
+              3. <strong>Nível da Contextualização Histórica no Segundo Templo:</strong> O monoteísmo do Shemá, o princípio jurídico da agência divina (<em>shaliah</em>) e a literatura intertestamentária (Enoque, Filo, Sabedoria).<br>
+              4. <strong>Nível da Análise Intertextual:</strong> Investigação de como os apóstolos citam e aplicam textos veterotestamentários de YHWH ao Filho.<br>
+              5. <strong>Nível da Avaliação Sistemática e Comparação de Modelos:</strong> Teste dialético dos principais modelos (Trinitarismo, Agência Elevada, Arianismo, Unitarismo e Modalismo) sob critérios de escopo, poder, parsimônia e coerência.
+            </p>
+          </div>
+
+          <h3 class="section-h3">1.3 Distinções Hermenêuticas Fundamentais</h3>
+          <p class="text-p">
+            Para evitar a confusão frequente entre dados bíblicos diretos e deduções sistemáticas posteriores, manteremos uma distinção rigorosa entre:
+          </p>
+          <ul style="margin-left:24px; line-height:1.8; font-size:1.05rem; font-family:var(--font-body); margin-bottom:18px;">
+            <li><strong>a)</strong> O que o texto bíblico afirma de maneira explícita (ex.: “O Pai é maior do que eu” em Jo 14:28; “A Palavra era Deus” em Jo 1:1c);</li>
+            <li><strong>b)</strong> O que constitui uma inferência lógica direta a partir do texto;</li>
+            <li><strong>c)</strong> O que representa uma hipótese interpretativa de determinado modelo;</li>
+            <li><strong>d)</strong> O que representa uma formulação dogmática ou conciliar posterior (como Niceia 325 d.C. e Constantinopla 381 d.C.);</li>
+            <li><strong>e)</strong> O que é consenso na erudição bíblica moderna versus o que permanece como debate em aberto entre especialistas.</li>
+          </ul>
+
+          <h3 class="section-h3">1.4 O Princípio da Imparcialidade e a Ética da Investigação</h3>
+          <p class="text-p">
+            Adotamos como princípio orientador a admoestação apostólica registrada em 1 Tessalonicenses 5:21: <em>“Examinai todas as coisas; retende o que é bom.”</em>
+            Isso significa que passagens que parecem favorecer a plena divindade de Jesus serão examinadas em sua força máxima, e passagens que expressam subordinação e dependência serão tratadas com idêntico rigor, evitando qualquer distorção sectária.
+          </p>
+
+          <div class="pagination-bar">
+            <span></span>
+            <button class="btn-nav-page" onclick="showChapter('cap2')">Próximo: 2. Monoteísmo & 2º Templo →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 2
+             ========================================================================== -->
+        <div id="view-cap2" class="chapter-view">
+          <h2 class="section-h2">2. O Fundamento Monoteísta das Escrituras Hebraicas e o Judaísmo do Segundo Templo</h2>
+          
+          <h3 class="section-h3">2.1 O Shemá Israel (Dt 6:4) e a Unicidade Absoluta de YHWH</h3>
+          <p class="text-p">
+            Toda a teologia do Novo Testamento assenta-se sobre o alicerce monoteísta das Escrituras Hebraicas. O coração da confissão de fé de Israel encontra-se em <span class="bible-ref" onclick="openStudy('dt6_4')">Deuteronômio 6:4</span>, texto conhecido como o Shemá:
+          </p>
+          <div class="callout-box">
+            <p style="font-family:'Times New Roman', serif; font-size:1.25rem; direction:rtl; text-align:right;">שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד</p>
+            <p><strong>Šəmaʿ Yiśrāʾēl YHWH ʾĕlōhênû YHWH ʾeḥād</strong><br>
+            <em>“Ouve, ó Israel: YHWH, nosso Deus, YHWH é um [ou: YHWH é o nosso Deus, YHWH somente].”</em></p>
+          </div>
+          <p class="text-p">
+            A palavra hebraica אֶחָד (<em>ʾeḥād</em>) denota a unicidade, singularidade e exclusividade de Deus como o único objeto legítimo de adoração de Israel. Quando questionado por um escriba sobre o primeiro mandamento, o próprio Jesus citou expressamente o Shemá como a base inegociável de sua fé (<span class="bible-ref" onclick="openStudy('dt6_4')">Marcos 12:29–30</span>).
+          </p>
+
+          <h3 class="section-h3">2.2 A Intransigência Monoteísta em Isaías 40–48</h3>
+          <p class="text-p">
+            A singularidade de YHWH atinge seu clímax em Isaías: <em>“Antes de mim nenhum Deus se formou, e depois de mim nenhum haverá. Eu, eu sou YHWH, e fora de mim não há salvador”</em> (<span class="bible-ref" onclick="openStudy('is43_10')">Isaías 43:10–11</span>; cf. 44:6; 45:5a). Isso estabelece o monoteísmo criacional estrito: YHWH é o único Criador incriado de todo o cosmos material e espiritual.
+          </p>
+
+          <h3 class="section-h3">2.3 O Campo Semântico de Elohim, Seres Celestiais e o Conselho Divino</h3>
+          <p class="text-p">
+            O termo hebraico אֱלֹהִים (<em>ʾĕlōhîm</em>) possui notável amplitude semântica. No Salmo 82:1, 6–7, Deus toma sua posição na assembleia divina e julga no meio dos “deuses” (<em>ʾelohim</em>). O texto bíblico demonstra que a língua hebraica admitia aplicar termos associados à esfera divina a seres subordinados (anjos, juízes régios) sem lhes conferir igualdade ontológica com YHWH. Jesus recorrerá ao Salmo 82 em João 10:34–36.
+          </p>
+
+          <h3 class="section-h3">2.4 O Princípio Jurídico-Teológico da Agência Divina (Shaliah) e seus Limites</h3>
+          <p class="text-p">
+            Na jurisprudência judaica antiga, o agente oficial (שָׁלִיחַ, <em>shaliah</em>) possuía autoridade jurídica plena para agir em nome do mandatário: <em>“O enviado de um homem é como o próprio homem”</em> (Mishna, <em>Berakhot</em> 5:5). O agente fala com a voz daquele que o enviou e seus decretos possuem força de lei.
+          </p>
+          <p class="text-p">
+            <strong>Limites Críticos do Shaliah:</strong> Embora o princípio explique com clareza como Jesus perdoa pecados em nome de Deus e exerce autoridade cósmica delegada, ele encontra limites evidentes em textos onde Jesus é pessoalmente identificado como Aquele por meio de quem todo o universo incriado foi originado (<span class="bible-ref" onclick="openStudy('jo1_1')">João 1:3</span>; <span class="bible-ref" onclick="openStudy('cl1_15')">Colossenses 1:16</span>; <span class="bible-ref" onclick="openStudy('hb1_10')">Hebreus 1:10–12</span>) ou onde recebe adoração universal irrestrita com Deus (<span class="bible-ref" onclick="openStudy('ap5_13')">Apocalipse 5:13–14</span>).
+          </p>
+
+          <h3 class="section-h3">2.5 Figuras Intermediárias no Judaísmo do Segundo Templo</h3>
+          <p class="text-p">
+            A literatura intertestamentária desenvolveu ricas categorias preparatórias:
+          </p>
+          <ul style="margin-left:24px; line-height:1.8; font-size:1.05rem; font-family:var(--font-body); margin-bottom:18px;">
+            <li><strong>A Sabedoria Personificada (Pv 8:22–31; Sabedoria de Salomão 7:25–26):</strong> Emanação pura da glória de Deus e artífice na criação.</li>
+            <li><strong>O Filho do Homem Escatológico (Dn 7:13–14; 1 Enoque):</strong> Figura preexistente entronizada para julgar as nações.</li>
+            <li><strong>O Logos de Filo de Alexandria:</strong> O Primogênito (<em>prōtogōnos</em>) e Arquiteto por meio de quem Deus criou o cosmos.</li>
+            <li><strong>O Debate dos "Dois Poderes no Céu":</strong> As correntes judaicas do século I sobre vice-regentes celestiais supremos.</li>
+          </ul>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap1')">← Anterior: 1. Introdução</button>
+            <button class="btn-nav-page" onclick="showChapter('cap3')">Próximo: 3. Preexistência & Criação →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 3
+             ========================================================================== -->
+        <div id="view-cap3" class="chapter-view">
+          <h2 class="section-h2">3. A Preexistência e o Papel Cósmico de Jesus na Criação</h2>
+          
+          <h3 class="section-h3">3.1 O Logos no Prólogo Joanino (Jo 1:1–14): A Sintaxe de ēn versus egeneto</h3>
+          <p class="text-p">
+            Em <span class="bible-ref" onclick="openStudy('jo1_1')">João 1:1–3</span>, o tempo imperfeito ἦν (<em>ēn</em>, "era / existia continuamente") descreve a existência permanente do Logos junto de Deus antes que o universo existisse. Em contraste, para a criação e para os homens, João utiliza o aoristo ἐγένετο (<em>egeneto</em>, "veio a existir", "passou a ser"). No versículo 14, o Logos que no princípio *era* (<em>ēn</em>), no tempo *fez-se* (<em>egeneto</em>) carne.
+          </p>
+
+          <h3 class="section-h3">3.2 O Primogênito e a Criação em Colossenses 1:15–20: Análise de prōtotokos</h3>
+          <p class="text-p">
+            Em <span class="bible-ref" onclick="openStudy('cl1_15')">Colossenses 1:15–17</span>, Cristo é chamado de <em>prōtotokos pasēs ktiseōs</em> ("primogênito de toda a criação").
+          </p>
+          <p class="text-p">
+            - <strong>Leitura Subordinacionista / Não Trinitária:</strong> Entende o genitivo como partitivo ("o primeiro ser produzido pertencente à criação"), por meio de quem todo o restante foi criado.<br>
+            - <strong>Leitura Trinitária e Intertextual:</strong> Demonstra que, nas Escrituras (Sl 89:27; Jr 31:9), <em>bekhor/prōtotokos</em> expressa soberania régia e supremacia. O versículo 16 introduz a razão causal: Cristo é o Primogênito *porque* nele e por meio dele foram criadas “todas as coisas” (<em>ta panta</em>).
+          </p>
+
+          <h3 class="section-h3">3.3 O Papel Mediador na Criação: A Distinção entre ek e dia</h3>
+          <p class="text-p">
+            O Novo Testamento mantém distinção preposicional consistente:
+          </p>
+          <div class="callout-box">
+            <p>
+              - <span class="bible-ref" onclick="openStudy('1co8_6')">1 Coríntios 8:6</span>: <em>“Um só Deus, o Pai, de quem [ἐξ οὗ, ex hou] são todas as coisas... e um só Senhor, Jesus Cristo, por meio de quem [δι’ οὗ, di’ hou] são todas as coisas.”</em><br>
+              - <span class="bible-ref" onclick="openStudy('jo1_1')">João 1:3</span>: <em>“Todas as coisas vieram a existir por meio dele [δι’ αὐτοῦ, di’ autou]...”</em><br>
+              - Hebreus 1:2: <em>“...por meio de quem [δι’ οὗ] fez o universo.”</em>
+            </p>
+          </div>
+          <p class="text-p">
+            A preposição ἐκ (<em>ek</em>) aponta para o Pai como a Fonte Primordial originadora, enquanto διά (<em>dia</em>) aponta para o Filho como o Agente Cósmico e Arquiteto executor da criação.
+          </p>
+
+          <h3 class="section-h3">3.4 Preexistência Pessoal e Consciência Messiânica nos Evangelhos</h3>
+          <p class="text-p">
+            Em João 8:58, Jesus declara: <em>“Antes que Abraão viesse a existir [genesthai], eu sou [egō eimi]”</em>. A reação dos líderes judeus em apanhar pedras demonstra que reconheceram a apropriação da linguagem teofânica de auto-revelação divina (Êx 3:14; Is 43:10). Em João 17:5, 24, Jesus confirma ter tido glória junto do Pai antes que o mundo existisse.
+          </p>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap2')">← Anterior: 2. Monoteísmo</button>
+            <button class="btn-nav-page" onclick="showChapter('cap4')">Próximo: 4. Jesus é Chamado de Deus? →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 4
+             ========================================================================== -->
+        <div id="view-cap4" class="chapter-view">
+          <h2 class="section-h2">4. Os Textos Onde Jesus é Chamado de Deus (Theos) e Títulos Elevados</h2>
+          
+          <h3 class="section-h3">4.1 João 1:1c: Análise Exegética e Filológica de theos ēn ho logos</h3>
+          <p class="text-p">
+            Na oração <span class="bible-ref" onclick="openStudy('jo1_1c')">João 1:1c</span> (καὶ θεὸς ἦν ὁ λόγος), o substantivo θεός (<em>theos</em>) funciona como predicado nominal anartro pré-verbal. As pesquisas filológicas de Philip B. Harner (<em>JBL</em> 1973), Daniel B. Wallace e Paul Stephen Dixon demonstraram que sua função primária é **qualitativa**: descreve a natureza e essência divina do Logos, evitando tanto o modalismo (confundir o Filho com o Pai) quanto o politeísmo.
+          </p>
+
+          <h3 class="section-h3">4.2 João 1:18: Crítica Textual (monogenēs theos vs. monogenēs huios)</h3>
+          <p class="text-p">
+            A leitura <span class="bible-ref" onclick="openStudy('jo1_18')">μονογενὴς θεός</span> (<em>monogenēs theos</em>, "o Deus unigênito") é atestada pelas testemunhas manuscritas mais antigas e qualificadas (Papiro P66, P75, Códice Sinaítico, Vaticano). O próprio texto joanino aplica o título *theos* a Jesus no seio do Pai.
+          </p>
+
+          <h3 class="section-h3">4.3 João 20:28: A Confissão de Tomé (ho kyrios mou kai ho theos mou)</h3>
+          <p class="text-p">
+            Em <span class="bible-ref" onclick="openStudy('jo20_28')">João 20:28</span>, Tomé dirige-se diretamente a Jesus ressuscitado dizendo: <em>“Meu Senhor e meu Deus!”</em> (ὁ κύριός μου καὶ ὁ θεός μου). A narrativa introduz com <em>“disse-lhe”</em> (<em>eipen autō</em>), constituindo o clímax teológico do Evangelho antes do encerramento em 20:31.
+          </p>
+
+          <h3 class="section-h3">4.4 Filipenses 2:6–11: Morphē Theou e a Sintaxe de Harpagmos</h3>
+          <p class="text-p">
+            Em <span class="bible-ref" onclick="openStudy('fp2_6')">Filipenses 2:6–11</span>, Cristo subsistia <em>en morphē theou</em> ("em forma de Deus") e não considerou o ser igual a Deus como <em>harpagmon</em> ("privilégio a ser explorado egoisticamente" — Roy Hoover, <em>HTR</em> 1971), mas esvaziou-se a si mesmo assumindo a forma de servo.
+          </p>
+
+          <h3 class="section-h3">4.5 Colossenses 2:9: A Plenitude da Deidade (theotēs vs. theiotēs)</h3>
+          <p class="text-p">
+            Em <span class="bible-ref" onclick="openStudy('cl2_9')">Colossenses 2:9</span>, Paulo emprega o substantivo θεότης (<em>theotēs</em>, a própria essência de ser Deus), afirmando que n’Ele habita corporalmente toda a plenitude da divindade.
+          </p>
+
+          <h3 class="section-h3">4.6 Outras Passagens Relevantes de Alta Cristologia</h3>
+          <p class="text-p">
+            - <span class="bible-ref" onclick="openStudy('hb1_8')">Hebreus 1:8–9</span>: Vocativo <em>“O teu trono, ó Deus, é para todo o sempre”</em> (citando Sl 45:6–7).<br>
+            - <span class="bible-ref" onclick="openStudy('tt2_13')">Tito 2:13</span> e 2 Pedro 1:1: A Regra de Granville Sharp referindo <em>“nosso grande Deus e Salvador Jesus Cristo”</em> à mesma pessoa.<br>
+            - <span class="bible-ref" onclick="openStudy('is9_6')">Isaías 9:6</span>: O título messiânico profético <em>El Gibbor</em> (Deus Poderoso).<br>
+            - <span class="bible-ref" onclick="openStudy('jo10_30')">João 10:30</span>: <em>“Eu e o Pai somos um”</em> (neutro <em>hen</em>: unidade essencial e funcional de poder).
+          </p>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap3')">← Anterior: 3. Preexistência</button>
+            <button class="btn-nav-page" onclick="showChapter('cap5')">Próximo: 5. Identidade de YHWH →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 5
+             ========================================================================== -->
+        <div id="view-cap5" class="chapter-view">
+          <h2 class="section-h2">5. Jesus e a Identidade de YHWH no Novo Testamento e a Devoção Primitiva</h2>
+          
+          <h3 class="section-h3">5.1 A Tradução de YHWH por Kyrios na Septuaginta e seu Impacto</h3>
+          <p class="text-p">
+            Na Septuaginta, o Nome divino יהוה (YHWH) era traduzido por κύριος (<em>Kyrios</em>). Ao proclamarem <em>Kyrios Iēsous</em> ("Jesus é o Senhor"), os apóstolos apropriavam-se da linguagem veterotestamentária da soberania divina de Israel.
+          </p>
+
+          <h3 class="section-h3">5.2 Textos de YHWH Aplicados ao Filho no Novo Testamento</h3>
+          <p class="text-p">
+            - <span class="bible-ref" onclick="openStudy('rm10_13')">Romanos 10:9–13</span> aplica Joel 2:32 (invocar o nome de YHWH para salvação) a Jesus.<br>
+            - <span class="bible-ref" onclick="openStudy('fp2_10')">Filipenses 2:10–11</span> aplica Isaías 45:23 (todo joelho se dobrará perante YHWH) à exaltação de Jesus.<br>
+            - Marcos 1:2–3 aplica Isaías 40:3 (preparar o caminho de YHWH) a Jesus.
+          </p>
+
+          <h3 class="section-h3">5.3 O Salmo 102 em Hebreus 1:10–12: O Filho e a Criação Imutável</h3>
+          <p class="text-p">
+            Em <span class="bible-ref" onclick="openStudy('hb1_10')">Hebreus 1:10–12</span>, a oração a YHWH do Salmo 102 (<em>“Tu, Senhor, no princípio fundaste a terra...”</em>) é aplicada expressamente ao Filho como Criador imutável. Richard Bauckham (<em>God Crucified</em>) demonstra que os autores neotestamentários incluíram Jesus dentro da identidade soberana do único Deus.
+          </p>
+
+          <h3 class="section-h3">5.4 A Devoção no Cristianismo Primitivo e a Adoração Cósmica</h3>
+          <p class="text-p">
+            Larry Hurtado (<em>Lord Jesus Christ</em>) documentou a devoção cultual única prestada a Jesus no século I: orações (At 7:59; 2 Co 12:8), hinos cúlticos e adoração universal simultânea em <span class="bible-ref" onclick="openStudy('ap5_13')">Apocalipse 5:13–14</span> (<em>“Àquele que está assentado no trono e ao Cordeiro seja o louvor e a honra”</em>).
+          </p>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap4')">← Anterior: 4. Jesus é Chamado de Deus?</button>
+            <button class="btn-nav-page" onclick="showChapter('cap6')">Próximo: 6. Distinção & Subordinação →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 6
+             ========================================================================== -->
+        <div id="view-cap6" class="chapter-view">
+          <h2 class="section-h2">6. A Distinção, Subordinação e a Relação Pai-Filho</h2>
+          
+          <h3 class="section-h3">6.1 O Pai como “O Único Deus Verdadeiro” e “Deus de Jesus”</h3>
+          <p class="text-p">
+            - <span class="bible-ref" onclick="openStudy('jo17_3')">João 17:3</span>: Jesus ora ao Pai chamando-o de <em>“o único Deus verdadeiro”</em> (σὲ τὸν μόνον ἀληθινὸν θεόν) e apresentando-se como Aquele que foi enviado.<br>
+            - <span class="bible-ref" onclick="openStudy('jo20_17')">João 20:17</span>: Jesus ressuscitado declara: <em>“Subo para meu Pai e vosso Pai, para meu Deus e vosso Deus.”</em><br>
+            - Efésios 1:3, 17: Paulo chama Deus de <em>“o Deus de nosso Senhor Jesus Cristo”</em>.
+          </p>
+
+          <h3 class="section-h3">6.2 “O Pai é Maior do que Eu” e a Limitação do Conhecimento</h3>
+          <p class="text-p">
+            Em João 14:28, Jesus afirma abertamente: <em>“O Pai é maior do que eu”</em>. Em <span class="bible-ref" onclick="openStudy('mc13_32')">Marcos 13:32</span>, Jesus afirma que o dia final é conhecido exclusivamente pelo Pai, e não pelo Filho.
+          </p>
+
+          <h3 class="section-h3">6.3 O Reino Escatológico e a Sujeição Final do Filho (1 Co 15:24–28)</h3>
+          <p class="text-p">
+            Em <span class="bible-ref" onclick="openStudy('1co15_28')">1 Coríntios 15:24–28</span>, Paulo estabelece que, após subjugar todos os inimigos, <em>o próprio Filho se sujeitará Àquele que lhe sujeitou todas as coisas, para que Deus seja tudo em todos</em>.
+          </p>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap5')">← Anterior: 5. Identidade de YHWH</button>
+            <button class="btn-nav-page" onclick="showChapter('cap7')">Próximo: 7. História da Trindade →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 7
+             ========================================================================== -->
+        <div id="view-cap7" class="chapter-view">
+          <h2 class="section-h2">7. A Doutrina da Trindade e o Desenvolvimento Patrístico</h2>
+          
+          <h3 class="section-h3">7.1 Dados Bíblicos versus Formulação Conceitual Posterior</h3>
+          <p class="text-p">
+            O termo "Trindade" e as fórmulas técnicas de credos ecumênicos (*una substantia, tres personae*) não aparecem no texto bíblico. Representaram formulações conceituais desenvolvidas entre os séculos II e V para harmonizar o monoteísmo estrito com a divindade de Cristo.
+          </p>
+
+          <h3 class="section-h3">7.2 Pais Pré-Nicenos e as Controvérsias Conciliares</h3>
+          <p class="text-p">
+            - <strong>Pais Apologistas (Justino, Tertuliano, Orígenes):</strong> Ensinavam a cristologia do Logos com traços claros de subordinação ontológica.<br>
+            - <strong>Niceia (325 d.C.):</strong> A controvérsia entre Ário e Atanásio resultou no termo <em>homoousios</em> (consubstancial).<br>
+            - <strong>Constantinopla (381 d.C.):</strong> Definição da divindade do Espírito Santo e a fórmula: uma essência e três pessoas (μία οὐσία, τρεῖς ὑποστάσεις).<br>
+            - <strong>Calcedônia (451 d.C.):</strong> Definição das duas naturezas em Cristo (verdadeiramente Deus e verdadeiramente homem).
+          </p>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap6')">← Anterior: 6. Distinção & Subordinação</button>
+            <button class="btn-nav-page" onclick="showChapter('cap8')">Próximo: 8. Quadro Comparativo →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 8
+             ========================================================================== -->
+        <div id="view-cap8" class="chapter-view">
+          <h2 class="section-h2">8. Quadro Comparativo das Cristologias Históricas</h2>
+          
+          <div class="table-wrap">
+            <table class="jw-table">
+              <thead>
+                <tr>
+                  <th>Critério / Questão</th>
+                  <th>Trinitarismo Clássico</th>
+                  <th>Agência Divina Elevada</th>
+                  <th>Arianismo Histórico</th>
+                  <th>Unitarismo Bíblico</th>
+                  <th>Modalismo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Quem é Jesus?</strong></td>
+                  <td>Deus Filho co-eterno, 2ª pessoa da Trindade.</td>
+                  <td>Filho Primogênito, Agente Supremo de YHWH.</td>
+                  <td>Primeira criatura gerada antes do cosmos.</td>
+                  <td>Homem concebido por milagre e exaltado.</td>
+                  <td>O próprio Pai manifestado como Filho.</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Preexistência</strong></td>
+                  <td>Eterna (geração eterna).</td>
+                  <td>Antes de todas as eras e da criação cósmica.</td>
+                  <td>Antes da criação do universo.</td>
+                  <td>Apenas no plano prévio de Deus.</td>
+                  <td>Sem distinção eterna de pessoas.</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Foi Criado?</strong></td>
+                  <td>Não; gerado incriado da substância do Pai.</td>
+                  <td>Gerado/produzido pelo Pai antes das eras.</td>
+                  <td>Sim, criado *ex nihilo* como primeira obra.</td>
+                  <td>Concebido no ventre de Maria.</td>
+                  <td>Não se aplica (modo de manifestação).</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Papel na Criação</strong></td>
+                  <td>Criador co-eterno através de quem o Pai cria.</td>
+                  <td>Arquiteto e Agente por meio de quem Deus criou.</td>
+                  <td>Instrumento criado utilizado por Deus.</td>
+                  <td>Não participa da criação material original.</td>
+                  <td>O único Deus operando no princípio.</td>
+                </tr>
+                <tr>
+                  <td><strong>5. Jesus é Theos?</strong></td>
+                  <td>Sim, em sentido ontológico essencial absoluto.</td>
+                  <td>Sim, em sentido qualitativo e representativo.</td>
+                  <td>Sim, em sentido derivado e secundário.</td>
+                  <td>Não, exceto em sentido funcional representativo.</td>
+                  <td>Sim, é o próprio Deus Pai encarnado.</td>
+                </tr>
+                <tr>
+                  <td><strong>6. Jesus é YHWH?</strong></td>
+                  <td>Sim, partilha da identidade de YHWH.</td>
+                  <td>Age com o Nome e Autoridade investida de YHWH.</td>
+                  <td>Não; é distinto e inferior a YHWH.</td>
+                  <td>Não; é servo e Messias de YHWH.</td>
+                  <td>Sim, é o próprio YHWH.</td>
+                </tr>
+                <tr>
+                  <td><strong>7. Recebe Adoração?</strong></td>
+                  <td>Sim, adoração divina irrestrita com o Pai.</td>
+                  <td>Sim, proskynesis como Rei à destra de Deus.</td>
+                  <td>Honra elevada, não adoração suprema.</td>
+                  <td>Honra messiânica como Rei subordinado.</td>
+                  <td>Sim, pois é o próprio Deus.</td>
+                </tr>
+                <tr>
+                  <td><strong>8. Onisciência</strong></td>
+                  <td>Sim na divindade; limitada na kénosis humana.</td>
+                  <td>Não; conhece o que o Pai lhe revela.</td>
+                  <td>Não; apenas o Pai conhece tudo.</td>
+                  <td>Não; conhece o que Deus lhe revelou.</td>
+                  <td>Sim, pois é o próprio Deus.</td>
+                </tr>
+                <tr>
+                  <td><strong>9. João 1:1c</strong></td>
+                  <td>"A Palavra era Deus por essência/natureza".</td>
+                  <td>"A Palavra era de natureza/essência divina".</td>
+                  <td>"A Palavra era um deus / ser divino criado".</td>
+                  <td>"A Palavra era o plano/propósito de Deus".</td>
+                  <td>"A Palavra era o próprio Deus Pai".</td>
+                </tr>
+                <tr>
+                  <td><strong>10. João 20:28</strong></td>
+                  <td>Confissão direta da deidade essencial de Jesus.</td>
+                  <td>Reconhecimento de Deus operando no Messias.</td>
+                  <td>Título honorífico de representação divina.</td>
+                  <td>Exclamação a Deus Pai ao ver Cristo.</td>
+                  <td>Reconhecimento de que Jesus é o Pai.</td>
+                </tr>
+                <tr>
+                  <td><strong>11. Colossenses 1:15</strong></td>
+                  <td>Primogênito = Soberano e herdeiro sobre a criação.</td>
+                  <td>Primogênito = Primeiro gerado e herdeiro cósmico.</td>
+                  <td>Primogênito = Primeira criatura produzida.</td>
+                  <td>Primogênito = Primeiro ressuscitado.</td>
+                  <td>Título da humanidade assumida por Deus.</td>
+                </tr>
+                <tr>
+                  <td><strong>12. Hebreus 1:10–12</strong></td>
+                  <td>O Filho é o YHWH Criador do Salmo 102.</td>
+                  <td>Textos de YHWH aplicados ao Filho como Agente.</td>
+                  <td>Refere-se a Deus que estabelece o Filho.</td>
+                  <td>Refere-se à fundação da era messiânica.</td>
+                  <td>O Filho é o próprio Criador de Gênesis.</td>
+                </tr>
+                <tr>
+                  <td><strong>13. João 17:3</strong></td>
+                  <td>O Pai é o Deus verdadeiro contra ídolos pagãos.</td>
+                  <td>O Pai é a única pessoa que é o Deus Supremo.</td>
+                  <td>O Pai é o único Deus supremo incriado.</td>
+                  <td>O Pai é o único Deus; Jesus é o homem enviado.</td>
+                  <td>O Pai é a divindade em si mesma.</td>
+                </tr>
+                <tr>
+                  <td><strong>14. 1 Coríntios 15:28</strong></td>
+                  <td>Subordinação voluntária e econômica do Filho.</td>
+                  <td>Subordinação ontológica permanente do Filho.</td>
+                  <td>Subordinação da criatura ao seu Criador.</td>
+                  <td>Subordinação do homem Messias a Deus.</td>
+                  <td>Absorção da manifestação humana em Deus.</td>
+                </tr>
+                <tr>
+                  <td><strong>15. Principal Força</strong></td>
+                  <td>Explica Jo 1:1, Cl 2:9, Hb 1:10 e adoração em Ap 5.</td>
+                  <td>Harmoniza Jo 17:3, 1 Co 8:6 e 1 Co 15:28 com preexistência.</td>
+                  <td>Explica dependência e subordinação direta.</td>
+                  <td>Preserva monoteísmo estrito e humanidade.</td>
+                  <td>Simplicidade lógica: um só Deus.</td>
+                </tr>
+                <tr>
+                  <td><strong>16. Maior Dificuldade</strong></td>
+                  <td>Textos de sujeição real e desconhecimento (Mc 13:32).</td>
+                  <td>Aplicação de textos de YHWH Criador (Hb 1:10–12).</td>
+                  <td>Adoração cósmica universal a Cristo (Ap 5:13).</td>
+                  <td>Preexistência explícita (Jo 1:1; 8:58; 17:5).</td>
+                  <td>Oração de Jesus e o relato do batismo.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap7')">← Anterior: 7. História da Trindade</button>
+            <button class="btn-nav-page" onclick="showChapter('cap9')">Próximo: 9. Avaliação Crítica →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 9
+             ========================================================================== -->
+        <div id="view-cap9" class="chapter-view">
+          <h2 class="section-h2">9. Avaliação Crítica dos Argumentos e Teste de Modelos</h2>
+          
+          <h3 class="section-h3">9.1 Os Sete Pilares Textuais Estabelecidos com Segurança</h3>
+          <ol style="margin-left:24px; line-height:1.8; font-size:1.05rem; font-family:var(--font-body); margin-bottom:18px;">
+            <li><strong>Monoteísmo Inegociável:</strong> O Pai é a Fonte de tudo (Dt 6:4; Is 44:6; 1 Co 8:6).</li>
+            <li><strong>Distinção Pessoal Permanente:</strong> Jesus ora ao Pai e faz Sua vontade (Jo 17:1–5).</li>
+            <li><strong>Preexistência e Criação Cósmica:</strong> Jesus existia antes do mundo e foi o Agente da criação (Jo 1:1–3; Cl 1:16–17).</li>
+            <li><strong>Humanidade Completa:</strong> Nasceu sob a Lei e experimentou fraqueza e morte real (Jo 1:14; Hb 2:14).</li>
+            <li><strong>Títulos Divinos Atribuídos a Jesus:</strong> Chamado de <em>theos</em> e portador da <em>theotēs</em> (Jo 1:1; 20:28; Cl 2:9).</li>
+            <li><strong>Textos de YHWH Aplicados a Jesus:</strong> Salmo 102, Isaías 45 e Joel 2 aplicados ao Filho.</li>
+            <li><strong>Sujeição Escatológica Final:</strong> O Filho se sujeita a Deus para que Deus seja tudo em todos (1 Co 15:28).</li>
+          </ol>
+
+          <h3 class="section-h3">9.2 Aplicação dos Quatro Critérios Científicos</h3>
+          <p class="text-p">
+            - <strong>Escopo Explicativo:</strong> A Agência Divina Elevada abrange tanto a preexistência cósmica quanto a subordinação permanente com elevada fluidez textual.<br>
+            - <strong>Poder Explicativo:</strong> Explica passagens de sujeição e dependência sem necessidade de hipóteses ad hoc excessivas.<br>
+            - <strong>Parsimônia Histórica:</strong> Enquadra-se com perfeição no pensamento judaico do Primeiro Século.<br>
+            - <strong>Coerência Lógica:</strong> Evita contradições lógicas internas sobre unicidade e distinção.
+          </p>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap8')">← Anterior: 8. Quadro Comparativo</button>
+            <button class="btn-nav-page" onclick="showChapter('cap10')">Próximo: 10. Conclusão Final →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             CAPÍTULO 10
+             ========================================================================== -->
+        <div id="view-cap10" class="chapter-view">
+          <h2 class="section-h2">10. Conclusão da Investigação: Quem é Jesus Segundo as Evidências?</h2>
+          
+          <div class="callout-box">
+            <div class="callout-title">Declaração Conclusiva • CCIα</div>
+            <p><strong>Jesus de Nazaré é o Filho unigênito de Deus, o Logos preexistente a todas as eras, o Messias prometido de Israel, o Senhor ressuscitado e o Supremo Agente por meio de quem Deus criou o universo e realizou a redenção humana. Entretanto, Jesus é ontologicamente distinto do Deus Todo-Poderoso, o Pai. O Pai permanece como o único Deus verdadeiro, a Fonte primordial de toda a realidade, e o Deus de nosso Senhor Jesus Cristo.</strong></p>
+          </div>
+
+          <h3 class="section-h3">10.1 Quatro Pilares Inegociáveis da Conclusão</h3>
+          <ul style="margin-left:24px; line-height:1.8; font-size:1.05rem; font-family:var(--font-body); margin-bottom:18px;">
+            <li>1. Jesus declara que o Pai é <em>“o único Deus verdadeiro”</em> (<span class="bible-ref" onclick="openStudy('jo17_3')">João 17:3</span>).</li>
+            <li>2. Paulo declara que <em>“há um só Deus, o Pai... e um só Senhor, Jesus Cristo”</em> (<span class="bible-ref" onclick="openStudy('1co8_6')">1 Coríntios 8:6</span>).</li>
+            <li>3. Jesus ressuscitado relaciona-se com o Pai como <em>“meu Deus”</em> (<span class="bible-ref" onclick="openStudy('jo20_17')">João 20:17</span>).</li>
+            <li>4. No encerramento da história, <em>o próprio Filho se sujeitará a Deus para que Deus seja tudo em todos</em> (<span class="bible-ref" onclick="openStudy('1co15_28')">1 Coríntios 15:28</span>).</li>
+          </ul>
+
+          <h3 class="section-h3">10.2 Considerações Finais</h3>
+          <p class="text-p">
+            A busca pela verdade bíblica exige a coragem de examinar os textos difíceis sem partidarismos. É no confronto honesto com a totalidade das Escrituras que a fé é aprofundada e purificada.
+          </p>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap9')">← Anterior: 9. Avaliação</button>
+            <button class="btn-nav-page" onclick="showChapter('capRef')">Ver Bibliografia Acadêmica →</button>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             BIBLIOGRAFIA ACADÊMICA
+             ========================================================================== -->
+        <div id="view-capRef" class="chapter-view">
+          <h2 class="section-h2">Bibliografia Acadêmica de Referência</h2>
+          <ul style="margin-left:20px; line-height:1.9; font-size:0.92rem; color:var(--text-secondary);">
+            <li><strong>ALAND, Barbara et al.</strong> <em>Novum Testamentum Graece</em> (NA28). Stuttgart: Deutsche Bibelgesellschaft, 2012.</li>
+            <li><strong>BAUCKHAM, Richard.</strong> <em>God Crucified: Monotheism and Christology in the New Testament</em>. Eerdmans, 1998.</li>
+            <li><strong>DANKER, F. W. et al.</strong> <em>A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG)</em>. 3ª ed. Univ. of Chicago Press, 2000.</li>
+            <li><strong>DUNN, James D. G.</strong> <em>Christology in the Making: A New Testament Inquiry into the Origins of the Doctrine of the Incarnation</em>. 2ª ed. Eerdmans, 1989.</li>
+            <li><strong>HARNER, Philip B.</strong> “Qualitative Anarthrous Predicate Nouns: Mark 15:39 and John 1:1”. <em>Journal of Biblical Literature</em> 92 (1973): 75–87.</li>
+            <li><strong>HARRIS, Murray J.</strong> <em>Jesus as God: The New Testament Use of Theos in Reference to Jesus</em>. Baker Books, 1992.</li>
+            <li><strong>HOOVER, Roy W.</strong> “The Harpagmos Enigma: A Philological Solution”. <em>Harvard Theological Review</em> 64 (1971): 95–119.</li>
+            <li><strong>HURTADO, Larry W.</strong> <em>Lord Jesus Christ: Devotion to Jesus in Earliest Christianity</em>. Eerdmans, 2003.</li>
+            <li><strong>METZGER, Bruce M.</strong> <em>A Textual Commentary on the Greek New Testament</em>. 2ª ed. German Bible Society, 1994.</li>
+            <li><strong>SEGAL, Alan F.</strong> <em>Two Powers in Heaven: Early Rabbinic Reports about Christianity and Gnosticism</em>. Brill, 1977.</li>
+            <li><strong>WALLACE, Daniel B.</strong> <em>Greek Grammar Beyond the Basics: An Exegetical Syntax of the New Testament</em>. Zondervan, 1996.</li>
+            <li><strong>WRIGHT, N. T.</strong> <em>The Climax of the Covenant: Christ and the Law in Pauline Theology</em>. Fortress Press, 1992.</li>
+          </ul>
+
+          <div class="pagination-bar">
+            <button class="btn-nav-page" onclick="showChapter('cap10')">← Voltar para 10. Conclusão</button>
+            <button class="btn-nav-page" onclick="showChapter('cap1')">Voltar ao Início</button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Coluna 3: Painel de Estudo Lateral (Bíblia de Estudo) -->
+    <aside class="study-panel" id="studyPanel">
+      <div class="study-panel-header">
+        <span class="study-panel-title">📖 Nota de Estudo & Original</span>
+        <button class="btn-close-study" onclick="closeStudyPanel()">✕</button>
+      </div>
+      <div id="studyPanelContent"></div>
+    </aside>
+
+  </div>
+
+  <!-- Rodapé Institucional -->
+  <footer class="site-footer">
+    <p>Comunidade Cristã Irmãos Alétheia (CCIα)</p>
+    <p style="margin-top:4px; opacity:0.8;">Estudo das Escrituras e Investigação Histórica</p>
+  </footer>
+
+  <!-- Script de Navegação e Estudo -->
+  <script>
+    const studyNotes = {
+      'dt6_4': {
+        ref: 'Deuteronômio 6:4',
+        title: 'O Shemá Israel',
+        hebrew: 'שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד',
+        translit: 'Šəmaʿ Yiśrāʾēl YHWH ʾĕlōhênû YHWH ʾeḥād',
+        literal: 'Ouve, ó Israel: YHWH, nosso Deus, YHWH é um [ou: YHWH somente].',
+        explanation: 'Declaração fundamental da unicidade de Deus, citada por Jesus em Marcos 12:29.',
+        trin: 'Afirma a unicidade do Deus de Israel cuja Divindade subsiste em três pessoas.',
+        nonTrin: 'Confirmação direta de que a pessoa de YHWH é o único Deus verdadeiro supremo.'
+      },
+      'is43_10': {
+        ref: 'Isaías 43:10–11',
+        title: 'A Exclusividade de YHWH',
+        hebrew: 'לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה׃ אָנֹכִי אָנֹכִי יְהוָה',
+        translit: 'lǝpānay lōʾ-nôṣar ʾēl wǝʾaḥăray lōʾ yihyeh; ʾānōkî ʾānōkî YHWH',
+        literal: 'Antes de mim não foi formado nenhum Deus, e depois de mim não haverá. Eu, eu sou YHWH.',
+        explanation: 'Estabelece o monoteísmo estrito: Deus não admite deuses anteriores, posteriores ou paralelos.',
+        trin: 'Cristo, sendo Salvador, deve estar incluído na divindade de YHWH.',
+        nonTrin: 'YHWH é o único Deus supremo; Cristo opera como o Salvador delegado enviado por Ele.'
+      },
+      'jo1_1': {
+        ref: 'João 1:1–3',
+        title: 'O Logos no Princípio',
+        greek: 'Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.',
+        translit: 'En archē ēn ho logos, kai ho logos ēn pros ton theon, kai theos ēn ho logos.',
+        literal: 'No princípio era o Logos, e o Logos estava com Deus, e Deus [qualitativo] era o Logos.',
+        explanation: 'O verbo ἦν (era) no imperfeito denota existência contínua antes da criação.',
+        trin: 'O Filho é co-eterno e compartilha da mesma essência divina do Pai.',
+        nonTrin: 'O Filho é o Logos preexistente gerado pelo Pai antes de todo o universo.'
+      },
+      'jo1_1c': {
+        ref: 'João 1:1c',
+        title: 'A Sintaxe de theos ēn ho logos',
+        greek: 'καὶ θεὸς ἦν ὁ λόγος',
+        translit: 'kai theos ēn ho logos',
+        literal: 'e de natureza divina / Deus por essência era o Logos.',
+        explanation: 'O predicado theos sem artigo e antes do verbo possui valor QUALITATIVO (Harner, Wallace).',
+        trin: 'Afirma a divindade essencial consubstancial do Logos.',
+        nonTrin: 'Expressa a natureza divina e excelência do Filho preexistente.'
+      },
+      'jo1_18': {
+        ref: 'João 1:18',
+        title: 'monogenēs theos',
+        greek: 'θεὸν οὐδεὶς ἑώρακεν πώποτε· μονογενὴς θεὸς ὁ ὢν εἰς τὸν κόλπον τοῦ πατρὸς',
+        translit: 'theon oudeis heōraken pōpote; monogenēs theos ho ōn eis ton kolpon tou patros',
+        literal: 'A Deus ninguém jamais viu; o Deus unigênito, que está no seio do Pai, esse o revelou.',
+        explanation: 'Os manuscritos mais antigos (P66, P75, Sinaítico, Vaticano) sustentam monogenēs theos.',
+        trin: 'Cristo é explicitamente chamado de theos no seio do Pai.',
+        nonTrin: 'O Filho único gerado é o divino revelador e imagem do Deus invisível.'
+      },
+      'jo20_28': {
+        ref: 'João 20:28',
+        title: 'A Confissão de Tomé',
+        greek: 'ἀπεκρίθη Θωμᾶς καὶ εἶπεν αὐτῷ· Ὁ κύριός μου καὶ ὁ θεός μου.',
+        translit: 'apekrithē Thōmas kai eipen autō: Ho kyrios mou kai ho theos mou.',
+        literal: 'Respondeu Tomé e disse-lhe: O Senhor meu e o Deus meu!',
+        explanation: 'A frase é introduzida por "disse-lhe" (eipen autō), dirigida diretamente a Jesus ressuscitado.',
+        trin: 'Reconhecimento inequívoco de Jesus como Senhor e Deus.',
+        nonTrin: 'Reconhecimento de Deus operando e manifestado plenamente no Messias ressuscitado.'
+      },
+      'fp2_6': {
+        ref: 'Filipenses 2:6–11',
+        title: 'Morphē Theou e Harpagmos',
+        greek: 'ὃς ἐν μορφῇ θεοῦ ὑπάρχων οὐχ ἁρπαγμὸν ἡγήσατο τὸ εἶναι ἴσα θεῷ...',
+        translit: 'hos en morphē theou hyparchōn ouch harpagmon hēgēsato to einai isa theō...',
+        literal: 'o qual, subsistindo em forma de Deus, não considerou o ser igual a Deus como algo a ser explorado egoisticamente...',
+        explanation: 'Roy Hoover (HTR 1971) demonstrou que harpagmos significa não explorar status em benefício próprio.',
+        trin: 'Cristo possuía condição divina e assumiu a natureza humana na encarnação.',
+        nonTrin: 'Cristo existia em glória celestial, mas recusou arrogar-se a posição suprema do Pai.'
+      },
+      'cl1_15': {
+        ref: 'Colossenses 1:15–17',
+        title: 'O Primogênito e a Criação',
+        greek: 'πρωτότοκος πάσης κτίσεως, ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα...',
+        translit: 'prōtotokos pasēs ktiseōs, hoti en autō ektisthē ta panta...',
+        literal: 'o primogênito sobre toda a criação, porque nele foram criadas todas as coisas...',
+        explanation: 'Prōtotokos no Antigo Testamento (Sl 89:27) expressa supremacia e soberania régia.',
+        trin: 'Cristo é o Herdeiro soberano incriado sobre toda a criação.',
+        nonTrin: 'Cristo é o primeiro gerado antes das eras e Agente da criação.'
+      },
+      'cl2_9': {
+        ref: 'Colossenses 2:9',
+        title: 'A Plenitude da Deidade (theotēs)',
+        greek: 'ὅτι ἐν αὐτῷ κατοικεῖ πᾶν τὸ πλήρωμα τῆς θεότητος σωματικῶς',
+        translit: 'hoti en autō katoikei pan to plērōma tēs theotētos sōmatikōs',
+        literal: 'porque nele habita corporalmente toda a plenitude da deidade [essência de ser Deus].',
+        explanation: 'Theotēs refere-se à deidade essencial, diferente de theiotēs (atributos divinos em Rm 1:20).',
+        trin: 'A plenitude da essência divina habita na pessoa encarnada de Cristo.',
+        nonTrin: 'Deus concedeu que em Cristo habitasse toda a plenitude de sua autoridade e poder.'
+      },
+      'hb1_8': {
+        ref: 'Hebreus 1:8–9',
+        title: 'O Salmo 45 Aplicado ao Filho',
+        greek: 'Ὁ θρόνος σου, ὁ θεός, εἰς τὸν αἰῶνα τοῦ αἰῶνος...',
+        translit: 'Ho thronos sou, ho theos, eis ton aiōna tou aiōnos...',
+        literal: 'O trono teu, ó Deus, é para todo o sempre...',
+        explanation: 'O nominativo articular atua como vocativo ("ó Deus"), paralelamente ao v. 9 ("por isso Deus, o teu Deus, te ungiu").',
+        trin: 'O Pai dirige-se ao Filho chamando-o de theos e entronizando-o.',
+        nonTrin: 'O Filho recebe o título theos como Rei régio ungido por Deus.'
+      },
+      'hb1_10': {
+        ref: 'Hebreus 1:10–12',
+        title: 'O Salmo 102 Aplicado ao Filho',
+        greek: 'Σὺ κατ’ ἀρχάς, κύριε, τὴν γῆν ἐθεμελίωσας...',
+        translit: 'Sy kat’ archas, kyrie, tēn gēn ethemeliōsas...',
+        literal: 'Tu, Senhor, no princípio fundaste a terra...',
+        explanation: 'A oração dirigida a YHWH no Salmo 102 é aplicada expressamente ao Filho como Criador imutável.',
+        trin: 'O Filho é incluído na identidade do YHWH Criador eterno.',
+        nonTrin: 'A fundação cósmica é atribuída a Cristo como o Agente por meio de quem Deus criou.'
+      },
+      'tt2_13': {
+        ref: 'Tito 2:13',
+        title: 'A Regra de Granville Sharp',
+        greek: 'τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ',
+        translit: 'tou megalou theou kai sōtēros hēmōn Iēsou Christou',
+        literal: 'do nosso grande Deus e Salvador, Jesus Cristo.',
+        explanation: 'A regra sintática de Sharp conecta "grande Deus" e "Salvador" à mesma pessoa: Jesus Cristo.',
+        trin: 'Jesus é expressamente confessado como nosso grande Deus e Salvador.',
+        nonTrin: 'Refere-se ao grande Deus Pai e ao Salvador Jesus, ou a Jesus como manifestação de Deus.'
+      },
+      'is9_6': {
+        ref: 'Isaías 9:6',
+        title: 'El Gibbor (Deus Poderoso)',
+        hebrew: 'פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִיעַד שַׂר־שָׁלוֹם',
+        translit: 'peleʾ yôʿēṣ ʾēl gibbôr ʾăbîʿad śar-šālôm',
+        literal: 'Maravilhoso Conselheiro, Deus Poderoso, Pai da Eternidade, Príncipe da Paz.',
+        explanation: 'O título El Gibbor ocorre novamente em Isaías 10:21 aplicando-se a YHWH.',
+        trin: 'Profecia da encarnação do Messias divino.',
+        nonTrin: 'Títulos teofóricos régios concedidos ao Rei messiânico representante de Deus.'
+      },
+      'jo10_30': {
+        ref: 'João 10:30',
+        title: '“Eu e o Pai somos um”',
+        greek: 'Ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν.',
+        translit: 'Egō kai ho patēr hen esmen.',
+        literal: 'Eu e o Pai somos um [gênero neutro: uma só coisa em propósito/poder].',
+        explanation: 'O numeral neutro ἕν (hen) indica unidade de ação e essência, sem modalismo.',
+        trin: 'Unidade essencial e co-igual de divindade entre Pai e Filho.',
+        nonTrin: 'Unidade perfeita de vontade e operação protetora do rebanho.'
+      },
+      'jo17_3': {
+        ref: 'João 17:3',
+        title: '“O Único Deus Verdadeiro”',
+        greek: 'ἵνα γινώσκωσιν σὲ τὸν μόνον ἀληθινὸν θεὸν καὶ ὃν ἀπέστειλας Ἰησοῦν Χριστόν.',
+        translit: 'hina ginōskōsin se ton monon alēthinon theon kai hon apesteilas Iēsoun Christon.',
+        literal: 'que conheçam a ti, o único Deus verdadeiro, e àquele que enviaste, Jesus Cristo.',
+        explanation: 'Jesus distingue claramente o Pai como "o único Deus verdadeiro" e a si mesmo como o enviado.',
+        trin: 'O Pai é o Deus verdadeiro em contraste com ídolos pagãos.',
+        nonTrin: 'Declaração direta de que apenas o Pai é o Deus Todo-Poderoso supremo.'
+      },
+      'jo20_17': {
+        ref: 'João 20:17',
+        title: '“Meu Deus e Vosso Deus”',
+        greek: 'ἀναβαίνω πρὸς τὸν πατέρα μου καὶ πατέρα ὑμῶν καὶ θεόν μου καὶ θεὸν ὑμῶν.',
+        translit: 'anabainō pros ton patera mou kai patera hymōn kai theon mou kai theon hymōn.',
+        literal: 'Subo para meu Pai e vosso Pai, e meu Deus e vosso Deus.',
+        explanation: 'Mesmo após a ressurreição em corpo glorificado, Jesus continua chamando o Pai de "meu Deus".',
+        trin: 'Expressa a relação na humanidade assumida por Cristo.',
+        nonTrin: 'Confirmação de que o Pai permanece como o Deus e autoridade suprema de Jesus.'
+      },
+      '1co8_6': {
+        ref: '1 Coríntios 8:6',
+        title: 'Um só Deus e Um só Senhor',
+        greek: 'εἷς θεὸς ὁ πατὴρ ἐξ οὗ τὰ πάντα... καὶ εἷς κύριος Ἰησοῦς Χριστὸς δι’ οὗ τὰ πάντα...',
+        translit: 'heis theos ho patēr ex hou ta panta... kai heis kyrios Iēsous Christos di’ hou ta panta...',
+        literal: 'um só Deus, o Pai, de quem são todas as coisas... e um só Senhor, Jesus Cristo, por meio de quem são todas as coisas...',
+        explanation: 'Paulo adapta o Shemá (Dt 6:4): o Pai é a Fonte de tudo (ek hou); Jesus é o Agente da criação (di\' hou).',
+        trin: 'Paulo inclui Jesus dentro da identidade monoteísta divina.',
+        nonTrin: 'Paulo distingue claramente o Pai (único Deus) de Jesus (o Senhor e Agente).'
+      },
+      '1co15_28': {
+        ref: '1 Coríntios 15:24–28',
+        title: 'A Sujeição Final do Filho',
+        greek: 'τότε καὶ αὐτὸς ὁ υἱὸς ὑποταγήσεται τῷ ὑποτάξαντι αὐτῷ τὰ πάντα...',
+        translit: 'tote kai autos ho huios hypotagēsetai tō hypotaxanti autō ta panta...',
+        literal: 'então também o próprio Filho se sujeitará àquele que lhe sujeitou todas as coisas, para que Deus seja tudo em todos.',
+        explanation: 'No encerramento escatológico, Cristo entrega o Reino ao Pai e coloca-se em sujeição eterna.',
+        trin: 'Subordinação voluntária e econômica do Filho na ordem da salvação.',
+        nonTrin: 'Demonstração definitiva da subordinação ontológica permanente do Filho a Deus.'
+      },
+      'mc13_32': {
+        ref: 'Marcos 13:32',
+        title: 'Limitação do Conhecimento',
+        greek: 'περὶ δὲ τῆς ἡμέρας ἐκείνης ἢ τῆς ὥρας οὐδεὶς οἶδεν... οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ.',
+        translit: 'peri de tēs hēmeras ekeinēs ē tēs hōras oudeis oiden... oude ho huios, ei mē ho patēr.',
+        literal: 'a respeito porém daquele dia ou hora ninguém sabe... nem o Filho, senão o Pai.',
+        explanation: 'Jesus declara que o dia final é conhecido exclusivamente pelo Pai.',
+        trin: 'Limitação voluntária assumida na natureza humana durante a encarnação.',
+        nonTrin: 'Evidência de que o Filho não possui onisciência absoluta inerente independente do Pai.'
+      },
+      'rm10_13': {
+        ref: 'Romanos 10:13',
+        title: 'Invocar o Nome do Senhor',
+        greek: 'Πᾶς γὰρ ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται.',
+        translit: 'Pas gar hos an epikalesētai to onoma kyriou sōthēsetai.',
+        literal: 'Pois todo aquele que invocar o nome do Senhor será salvo.',
+        explanation: 'Paulo cita Joel 2:32 (onde o hebraico traz o Tetragrama YHWH) e aplica diretamente a Jesus como Senhor.',
+        trin: 'Inclusão de Jesus na prerrogativa salvífica exclusiva de YHWH.',
+        nonTrin: 'Jesus é o Agente plenipotenciário por meio de quem a salvação de YHWH opera.'
+      },
+      'fp2_10': {
+        ref: 'Filipenses 2:10–11',
+        title: 'Todo Joelho se Dobrará',
+        greek: 'ἵνα ἐν τῷ ὀνόματι Ἰησοῦ πᾶν γόνυ κάμψῃ... εἰς δόξαν θεοῦ πατρός.',
+        translit: 'hina en tō onomati Iēsou pan gony kampsē... eis doxan theou patros.',
+        literal: 'para que ao nome de Jesus todo joelho se dobre... para a glória de Deus Pai.',
+        explanation: 'Citação direta de Isaías 45:23 com a finalidade expressa da glória de Deus Pai.',
+        trin: 'O Nome divino YHWH é conferido a Cristo encarnado.',
+        nonTrin: 'Deus concedeu autoridade régia ao Filho para que toda honra redunde em glória ao Pai.'
+      },
+      'ap5_13': {
+        ref: 'Apocalipse 5:13–14',
+        title: 'A Adoração Cósmica a Deus e ao Cordeiro',
+        greek: 'Τῷ καθημένῳ ἐπὶ τοῦ θρόνου καὶ τῷ ἀρνίῳ ἡ εὐλογία καὶ ἡ τιμὴ καὶ ἡ δόξα...',
+        translit: 'Tō kathēmenō epi tou thronou kai tō arniō hē eulogia kai hē timē kai hē doxa...',
+        literal: 'Àquele que está assentado sobre o trono e ao Cordeiro seja o louvor, a honra e a glória para todo o sempre.',
+        explanation: 'Toda criatura presta louvor simultâneo e idêntico a Deus e ao Cordeiro.',
+        trin: 'Adoração cultual divina dirigida conjuntamente ao Pai e ao Filho.',
+        nonTrin: 'Honra e louvor supremo prestados ao Redentor entronizado à direita de Deus.'
+      }
+    };
+
+    function showChapter(chapId) {
+      document.querySelectorAll('.chapter-view').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.chapter-nav-btn').forEach(btn => btn.classList.remove('active'));
+      
+      const targetView = document.getElementById('view-' + chapId);
+      if (targetView) targetView.classList.add('active');
+
+      const activeBtn = Array.from(document.querySelectorAll('.chapter-nav-btn')).find(b => b.getAttribute('onclick').includes(chapId));
+      if (activeBtn) activeBtn.classList.add('active');
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openStudy(verseKey) {
+      const data = studyNotes[verseKey];
+      if (!data) return;
+
+      const panel = document.getElementById('studyPanel');
+      const container = document.getElementById('studyPanelContent');
+
+      let originalBlock = '';
+      if (data.greek) {
+        originalBlock = `
+          <div class="study-box-label">🇬🇷 Texto Grego Original</div>
+          <div class="original-lang-text">${data.greek}</div>
+          <div class="translit-text">Transliteração: ${data.translit}</div>
+          <div class="literal-trans"><strong>Tradução Literal:</strong> ${data.literal}</div>
+        `;
+      } else if (data.hebrew) {
+        originalBlock = `
+          <div class="study-box-label">🇮🇱 Texto Hebraico Original</div>
+          <div class="original-lang-text hebrew-text">${data.hebrew}</div>
+          <div class="translit-text">Transliteração: ${data.translit}</div>
+          <div class="literal-trans"><strong>Tradução Literal:</strong> ${data.literal}</div>
+        `;
+      }
+
+      container.innerHTML = `
+        <div style="font-size:1.1rem; font-weight:700; color:var(--jw-link); margin-bottom:3px;">${data.ref}</div>
+        <div style="font-size:0.82rem; color:var(--text-muted); margin-bottom:12px;">${data.title}</div>
+
+        <div class="study-box">
+          ${originalBlock}
+        </div>
+
+        <div class="study-box">
+          <div class="study-box-label">📝 Análise Exegética</div>
+          <p style="font-size:0.9rem; line-height:1.55; margin-bottom:0;">${data.explanation}</p>
+        </div>
+
+        <div class="study-box">
+          <div class="study-box-label">⚖️ Perspectivas Interpretativas</div>
+          <div class="viewpoint-card trin">
+            <h4>Interpretação Trinitária</h4>
+            <p style="margin:0;">${data.trin}</p>
+          </div>
+          <div class="viewpoint-card non-trin">
+            <h4>Interpretação Não Trinitária / Agência</h4>
+            <p style="margin:0;">${data.nonTrin}</p>
+          </div>
+        </div>
+      `;
+
+      panel.classList.add('open');
+    }
+
+    function closeStudyPanel() {
+      document.getElementById('studyPanel').classList.remove('open');
+    }
+
+    function toggleTheme(themeName) {
+      document.documentElement.setAttribute('data-theme', themeName);
+      localStorage.setItem('cci_org_theme', themeName);
+    }
+
+    let currentFontSize = 16;
+    function adjustFont(delta) {
+      currentFontSize = Math.min(22, Math.max(14, currentFontSize + delta));
+      document.body.style.fontSize = currentFontSize + 'px';
+    }
+
+    function searchInArticle() {
+      const q = document.getElementById('sidebarSearch').value.toLowerCase();
+      if (!q || q.length < 3) return;
+
+      const activeView = document.querySelector('.chapter-view.active');
+      const paragraphs = activeView.querySelectorAll('.text-p, h2, h3');
+      for (let p of paragraphs) {
+        if (p.innerText.toLowerCase().includes(q)) {
+          p.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          p.style.backgroundColor = 'var(--accent-blue-light)';
+          setTimeout(() => { p.style.backgroundColor = 'transparent'; }, 2000);
+          break;
+        }
+      }
+    }
+
+    const savedTheme = localStorage.getItem('cci_org_theme') || 'light';
+    toggleTheme(savedTheme);
+  </script>
+</body>
+</html>

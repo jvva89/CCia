@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comunidade Cristã Irmãos Alétheia — CCIα</title>
+  
+  <!-- Fontes padrão limpas e organizacionais -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM ORGANIZACIONAL (ESTILO JW.ORG)
+       ========================================================================== */
+    :root {
+      /* Cores Padrão JW.org */
+      --jw-navy: #193c66;           /* Azul marinho corporativo */
+      --jw-navy-dark: #122c4d;      /* Azul escuro rodapé */
+      --jw-blue-bar: #234c7a;       /* Barra de navegação */
+      --jw-blue-hover: #16365c;
+      --jw-link: #0056b3;
+      --jw-link-hover: #003875;
+      
+      --bg-page: #f5f5f5;           /* Fundo neutro clássico */
+      --bg-surface: #ffffff;        /* Branco puro */
+      --bg-box: #f0f2f5;           /* Cinza suave para caixas */
+      --border-gray: #dcdcdc;       /* Bordas finas e sóbrias */
+      --border-subtle: #e8e8e8;
+      
+      --text-main: #222222;         /* Texto principal de alto contraste */
+      --text-secondary: #444444;    /* Texto secundário */
+      --text-muted: #666666;
+      
+      --accent-gold: #b38019;       /* Dourado sóbrio institucional */
+      --accent-gold-bg: #fcf8f0;
+      --accent-gold-border: #e8d7b0;
+      
+      --font-body: 'Noto Serif', Georgia, 'Times New Roman', serif;
+      --font-ui: 'Noto Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      
+      --container-width: 1040px;
+      --radius: 2px;                /* Cantos retos e limpos padrão jw.org */
+    }
+
+    [data-theme="sepia"] {
+      --bg-page: #f2e7d0;
+      --bg-surface: #f9f1e1;
+      --bg-box: #eae0c8;
+      --border-gray: #d4c7ac;
+      --text-main: #2b2316;
+      --text-secondary: #524430;
+      --jw-navy: #3a2e1e;
+      --jw-navy-dark: #292014;
+      --jw-blue-bar: #4c3c28;
+      --jw-link: #7a4600;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #13171f;
+      --bg-surface: #1a202c;
+      --bg-box: #242c3d;
+      --border-gray: #343e52;
+      --text-main: #ededed;
+      --text-secondary: #cccccc;
+      --text-muted: #999999;
+      --jw-navy: #161e2b;
+      --jw-navy-dark: #0f141d;
+      --jw-blue-bar: #1f2a3c;
+      --jw-link: #62a8ea;
+      --accent-gold-bg: #2b2416;
+      --accent-gold-border: #4d3d20;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-ui);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Cabeçalho Principal */
+    header.site-header {
+      background-color: var(--jw-navy);
+      color: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    }
+
+    .header-top {
+      max-width: var(--container-width);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-logo-img {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 3px;
+      border-radius: var(--radius);
+    }
+
+    .brand-titles h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      line-height: 1.2;
+    }
+    .brand-titles p {
+      font-size: 0.8rem;
+      opacity: 0.85;
+      font-weight: 400;
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-tool {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #ffffff;
+      padding: 5px 10px;
+      border-radius: var(--radius);
+      font-size: 0.8rem;
+      cursor: pointer;
+      font-family: var(--font-ui);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s;
+    }
+    .btn-tool:hover {
+      background: rgba(255,255,255,0.24);
+    }
+
+    /* Barra de Navegação */
+    nav.site-nav {
+      background-color: var(--jw-blue-bar);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .nav-inner {
+      max-width: var(--container-width);
+      margin: 0 auto;
+      display: flex;
+      padding: 0 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links a {
+      display: block;
+      padding: 10px 18px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background-color 0.15s;
+      border-bottom: 3px solid transparent;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      background-color: var(--jw-blue-hover);
+      border-bottom-color: #ffffff;
+    }
+
+    /* Estrutura Principal */
+    main.main-content {
+      max-width: var(--container-width);
+      margin: 24px auto 60px;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* 1. HERO / APRESENTAÇÃO */
+    section.hero-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-pre-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--jw-link);
+      letter-spacing: 0.5px;
+    }
+
+    .hero-title {
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-body);
+      font-size: 1.2rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .hero-meaning {
+      font-size: 0.95rem;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--jw-link);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.15s;
+    }
+    .btn-primary:hover {
+      background-color: var(--jw-link-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-box);
+      color: var(--text-main);
+      padding: 10px 20px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border-gray);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.15s;
+    }
+    .btn-secondary:hover {
+      background-color: var(--border-gray);
+    }
+
+    /* 2. SOBRE A CCIα (RESUMO CONCISO) */
+    section.section-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius);
+      padding: 30px 32px;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border-subtle);
+    }
+
+    .section-p {
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+    .section-p:last-child {
+      margin-bottom: 0;
+    }
+
+    .quote-box {
+      background-color: var(--bg-box);
+      border-left: 4px solid var(--jw-navy);
+      padding: 14px 18px;
+      margin: 18px 0;
+    }
+    .quote-box p {
+      font-family: var(--font-body);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.45;
+    }
+
+    /* 3. ESTUDOS EM DESTAQUE */
+    .featured-box {
+      background-color: var(--accent-gold-bg);
+      border: 1px solid var(--accent-gold-border);
+      border-left: 5px solid var(--accent-gold);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .featured-text {
+      max-width: 680px;
+    }
+
+    .featured-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .featured-heading {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .featured-desc {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* 4. COMO INVESTIGAMOS (4 ITENS) */
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .method-item {
+      background-color: var(--bg-box);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+
+    .method-item h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--jw-navy);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .method-item p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* 5. FRASE / VERSÍCULO */
+    section.verse-card {
+      background-color: var(--jw-navy);
+      color: #ffffff;
+      padding: 30px 20px;
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+    .verse-quote {
+      font-family: var(--font-body);
+      font-size: 1.45rem;
+      font-style: italic;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+
+    .verse-ref {
+      font-size: 0.9rem;
+      opacity: 0.85;
+      font-weight: 600;
+    }
+
+    /* 6. RODAPÉ INSTITUCIONAL */
+    footer.site-footer {
+      background-color: var(--jw-navy-dark);
+      color: #ffffff;
+      padding: 32px 20px;
+      margin-top: 20px;
+    }
+
+    .footer-inner {
+      max-width: var(--container-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-info h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .footer-info p {
+      font-size: 0.8rem;
+      opacity: 0.75;
+    }
+
+    .footer-nav {
+      display: flex;
+      gap: 18px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .footer-nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.86rem;
+      opacity: 0.85;
+    }
+    .footer-nav a:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .hero-card, .section-card {
+        padding: 24px 18px;
+      }
+      .hero-title {
+        font-size: 1.75rem;
+      }
+      .featured-box {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho Institucional -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand-wrap">
+        <img src="./CCIα (1).png" alt="Logo CCIα" class="brand-logo-img" onerror="this.style.display='none'">
+        <div class="brand-titles">
+          <h1>Comunidade Cristã Irmãos Alétheia</h1>
+          <p>CCIα • Pesquisa Bíblica e Investigação</p>
+        </div>
+      </a>
+
+      <div class="header-tools">
+        <button class="btn-tool" onclick="toggleTheme('light')">☀️ Claro</button>
+        <button class="btn-tool" onclick="toggleTheme('sepia')">📖 Sépia</button>
+        <button class="btn-tool" onclick="toggleTheme('dark')">🌙 Escuro</button>
+      </div>
+    </div>
+
+    <!-- Navegação -->
+    <nav class="site-nav">
+      <div class="nav-inner">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#estudos">Estudos</a></li>
+          <li><a href="#metodologia">Como investigamos</a></li>
+          <li><a href="quem-e-jesus.html">Estudo: Quem é Jesus?</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Conteúdo Principal Enxuto -->
+  <main class="main-content">
+
+    <!-- 1. HERO / APRESENTAÇÃO -->
+    <section class="hero-card">
+      <div class="hero-pre-title">Comunidade de Investigação Bíblica</div>
+      <h2 class="hero-title">Comunidade Cristã Irmãos Alétheia (CCIα)</h2>
+      <p class="hero-subtitle">Uma comunidade dedicada ao estudo das Escrituras e à busca sincera pela verdade.</p>
+      <p class="hero-meaning">Alétheia (ἀλήθεια) significa verdade.</p>
+      
+      <div class="hero-actions">
+        <a href="quem-e-jesus.html" class="btn-primary">Ver Estudo: Quem é Jesus? →</a>
+        <a href="#sobre" class="btn-secondary">Sobre nós</a>
+        <a href="#estudos" class="btn-secondary">Estudos</a>
+      </div>
+    </section>
+
+    <!-- 2. SOBRE A CCIα — RESUMO -->
+    <section class="section-card" id="sobre">
+      <h3 class="section-title">Sobre a CCIα</h3>
+      
+      <p class="section-p">
+        A <strong>Comunidade Cristã Irmãos Alétheia (CCIα)</strong> é uma comunidade voltada ao estudo bíblico sério, à investigação histórica e à busca honesta pela verdade. O nome grego <em>Alétheia</em> representa nosso princípio fundamental: buscar a verdade nas Escrituras sem receio de questionar e com disposição para reconsiderar conclusões à medida que novas evidências são compreendidas.
+      </p>
+
+      <div class="quote-box">
+        <p>“Não tenha medo de perguntar. Tenha medo apenas de deixar de procurar a verdade.”</p>
+      </div>
+
+      <p class="section-p">
+        Não buscamos simplesmente confirmar tradições prévias. Nosso compromisso é examinar o texto bíblico em seus idiomas originais, considerar o contexto histórico do Primeiro Século e avaliar argumentos com rigor, honestidade e respeito mútuo.
+      </p>
+    </section>
+
+    <!-- 3. ESTUDOS EM DESTAQUE -->
+    <section class="section-card" id="estudos" style="padding-bottom:20px;">
+      <h3 class="section-title">Estudos em Destaque</h3>
+      
+      <div class="featured-box">
+        <div class="featured-text">
+          <span class="featured-badge">Pesquisa Concluída • 10 Capítulos</span>
+          <h4 class="featured-heading">Quem é Jesus de Nazaré?</h4>
+          <p class="featured-desc">
+            Uma investigação sobre a identidade de Jesus à luz das Escrituras, dos textos antigos, das línguas originais e do contexto histórico.
+          </p>
+        </div>
+        <div>
+          <a href="quem-e-jesus.html" class="btn-primary" style="padding:12px 22px;">
+            Ler estudo →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMO INVESTIGAMOS (METODOLOGIA EM 4 ITENS) -->
+    <section class="section-card" id="metodologia">
+      <h3 class="section-title">Como Investigamos</h3>
+      <p style="font-size:0.95rem; color:var(--text-secondary);">
+        Nossa metodologia de estudo fundamenta-se em quatro pilares objetivos:
+      </p>
+
+      <div class="method-grid">
+        <div class="method-item">
+          <h4>📖 Escrituras</h4>
+          <p>Examinando os textos dentro do seu contexto bíblico integral, sem isolar versículos.</p>
+        </div>
+
+        <div class="method-item">
+          <h4>🏛️ Contexto Histórico</h4>
+          <p>Compreendendo o mundo e a cultura do Primeiro Século em que os textos foram produzidos.</p>
+        </div>
+
+        <div class="method-item">
+          <h4>🔤 Línguas Originais</h4>
+          <p>Analisando hebraico, aramaico e grego com o auxílio de léxicos acadêmicos consolidados.</p>
+        </div>
+
+        <div class="method-item">
+          <h4>⚖️ Análise Crítica</h4>
+          <p>Confrontando evidências, considerando diferentes interpretações e avaliando argumentos com rigor.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FRASE / VERSÍCULO -->
+    <section class="verse-card">
+      <div class="verse-quote">“Conhecereis a verdade, e a verdade vos libertará.”</div>
+      <div class="verse-ref">— João 8:32</div>
+    </section>
+
+  </main>
+
+  <!-- 6. RODAPÉ INSTITUCIONAL -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-info">
+        <h3>CCIα — Comunidade Cristã Irmãos Alétheia</h3>
+        <p>Estudo das Escrituras e busca sincera pela verdade.</p>
+      </div>
+
+      <ul class="footer-nav">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#estudos">Estudos</a></li>
+        <li><a href="quem-e-jesus.html">Quem é Jesus?</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Script Simples de Tema -->
+  <script>
+    function toggleTheme(themeName) {
+      document.documentElement.setAttribute('data-theme', themeName);
+      localStorage.setItem('cci_org_theme', themeName);
+    }
+
+    const savedTheme = localStorage.getItem('cci_org_theme') || 'light';
+    toggleTheme(savedTheme);
+  </script>
+</body>
+</html>
